@@ -1,0 +1,8 @@
+body { background: #f4f6f9; }
+.page-title { font-weight: 600; }
+.card-stat { border: 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.card-stat .value { font-size: 2rem; font-weight: 700; }
+.table-wrap { background: #fff; border-radius: .5rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.form-card { background: #fff; border-radius: .5rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); padding: 1.5rem; max-width: 820px; }
+.toast-area { position: fixed; top: 70px; right: 16px; z-index: 2000; width: 340px; }
+.spinner-bar { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 3000; }
