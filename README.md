@@ -77,11 +77,11 @@ Import `postman/rental-system.postman_collection.json` and run the collection to
 
 | Test case | Steps / input | Expected result | Actual |
 |---|---|---|---|
-| Create/read | Add property, open list and search | Record persists and is displayed | |
-| Update | Edit a tenant phone, refresh | Updated value persists | |
-| Delete/status | Terminate a lease; delete a unit with history | Lease Terminated / delete rejected with message | |
-| Invalid input | Submit tenant form with bad email/phone | Field errors; no row saved | |
-| Business rule | Create overlapping lease for same unit | Rejected (409) toast | |
+| Create/read | Add property, open list and search | Record persists and is displayed |Pass |
+| Update | Edit a tenant phone, refresh | Updated value persists |Pass |
+| Delete/status | Terminate a lease; delete a unit with history | Lease Terminated / delete rejected with message |Pass |
+| Invalid input | Submit tenant form with bad email/phone | Field errors; no row saved |Pass |
+| Business rule | Create overlapping lease for same unit | Rejected (409) toast |Pass |
 
 ## Screenshot checklist (PDF section 7)
 1 project folders · 2 dashboard · 3 create form + saved row · 4 search + lease/tenant detail · 5 edit + persisted value · 6 terminate lease / deactivate property · 7 Postman GET/POST/PUT/DELETE · 8 MySQL Workbench tables, rows and FK relationships.
